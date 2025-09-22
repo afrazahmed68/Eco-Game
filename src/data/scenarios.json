@@ -1,0 +1,52 @@
+[
+  {
+    "question": "You need energy for your city. What do you choose?",
+    "choices": [
+      {
+        "text": "Build solar panels",
+        "impact": "Clean energy with low pollution.",
+        "energy": 20,
+        "pollution": -5
+      },
+      {
+        "text": "Build coal power plant",
+        "impact": "High energy but pollutes heavily.",
+        "energy": 40,
+        "pollution": 20
+      }
+    ]
+  },
+  {
+    "question": "Water shortage is coming. What will you do?",
+    "choices": [
+      {
+        "text": "Promote rainwater harvesting",
+        "impact": "Saves water sustainably.",
+        "water": 20
+      },
+      {
+        "text": "Drill underground water",
+        "impact": "Quick water but depletes resources.",
+        "water": 10,
+        "pollution": 5
+      }
+    ]
+  },
+  {
+    "question": "The city needs more food. What’s your plan?",
+    "choices": [
+      {
+        "text": "Invest in organic farming",
+        "impact": "Healthier and eco-friendly farming.",
+        "energy": -10,
+        "pollution": -5
+      },
+      {
+        "text": "Expand industrial farming",
+        "impact": "Produces more food but increases pollution.",
+        "energy": 10,
+        "pollution": 15
+      }
+    ]
+  }
+]
